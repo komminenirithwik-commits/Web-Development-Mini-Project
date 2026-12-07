@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fit Zone Gym</title>
+    <style>
+        nav{
+            background-color: #333;
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            justify-content: space-between;
+        }
+        nav img{
+            height: 40px;
+            width: 60px;
+            margin-right: 10px;
+            border-radius: 10px;
+             }
+        nav ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            text-decoration: none;
+            color: white;
+        } 
+        
+        nav ul li{
+            margin: 0 10px;
+                }
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+                }
+        nav li a:hover{
+            color: #d8b36a;
+                }
+        header{
+            min-height: 100px;
+            background-image: url("gym background.webp");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 50px 20px;
+        }
+        header h1{
+            font-size: 45px;
+            margin-bottom: 15px;
+            color:  darkred;
+        }
+        header p{
+            font-size: 20px;
+            color: white;
+        }
+.about {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+}
+.about h2 {
+    color: chocolate;
+    font-size: 30px;
+}
+.about p {
+    color: black;
+    font-size: 18px;
+    line-height: 1.5;
+}
+.plans {
+    background-color: #f2f2f2;
+    padding: 30px;
+    text-align: center;
+}
+.plans h2 {
+    color: chocolate;
+    font-size: 30px;
+}
+.plan-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.plan-card {
+    background-color: white;
+    border: 3px solid black;
+    padding: 20px;
+    width: 250px;
+    box-sizing: border-box;
+}
+.plan-card h3 {
+    color: black;
+}
+.plan-card h4 {
+    color: chocolate;
+}
+.plan-card p {
+    color: black;
+    font-size: 16px;
+}
+.plan-card button {
+    background-color: chocolate;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    font-size: 16px;
+}
+.plan-card button:hover {
+    background-color: #a84300;
+}
+.trainers h2{
+    background-color: #f2f2f2;
+    padding: 30px;
+    color: chocolate;
+    
+}
+.coach-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.coach-card {
+    background-color: white;
+    border: 3px solid  black;
+    padding: 20px;
+    width: 250px;
+    box-sizing: border-box;
+}
+.coach-card h3 {
+    color: black;
+}
+.coach-card h4 {
+    color: chocolate;
+}
+.coach-card p {
+    color: black;
+    font-size: 16px;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+
+}
+.fitness-tips {
+    background-color: #f5faff;
+    padding: 25px;
+    margin: 20px;
+    border-left: 5px solid #e58b65;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.fitness-tips h2 {
+    color: #d97955;
+    font-size: 25px;
+}
+
+.fitness-tips p {
+    color: #444;
+    font-size: 16px;
+}
+
+.fitness-tips ul {
+    line-height: 2;
+    color: #333;
+}
+
+.remember {
+    margin-top: 20px;
+    font-style: italic;
+}
+
+
+
+    </style>
+</head>
+<body>
+    <nav id="navbar">
+        <a href="gym logo"><img src="gym logo1.avif" alt="FIT GYM ZONE Logo"></a>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#plans">Plans</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#contact">Contact</a>
+        </ul>
+    </nav>
+    <header>
+    <h1>FIT GYM ZONE</h1>
+
+    <p>
+        Welcome to Fit Gym Zone!<br>
+        Train Hard. Stay Strong.
+    </p>
+</header>
+    
+
+<div class="about" id="about">
+
+    <h2>About Us</h2>
+
+    <p>
+        Fit Zone Gym is a modern fitness center
+        dedicated to helping you achieve your health
+        and fitness goals. Our experienced trainers
+        and modern equipment provide the perfect
+        environment for your workouts.
+    </p>
+
+</div>
+
+
+
+<div class="plans" id="plans">
+
+    <h2>Membership Plans</h2>
+
+    <p>Choose the perfect plan for your fitness journey.</p>
+
+    <div class="plan-container">
+
+        <div class="plan-card">
+            <h3>Basic</h3>
+            <h4>₹999 / month</h4>
+            <p>Gym Access</p>
+            <p>6 AM to 10 AM</p>
+            <button>Join Now</button>
+        </div>
+
+        <div class="plan-card">
+            <h3>Pro</h3>
+            <h4>₹1499 / month</h4>
+            <p>Gym + Group Classes</p>
+            <p>Any Time</p>
+            <button>Join Now</button>
+        </div>
+
+        <div class="plan-card">
+            <h3>Elite</h3>
+            <h4>₹2499 / month</h4>
+            <p>Gym + Classes</p>
+            <p>Personal Trainer</p>
+            <button>Join Now</button>
+        </div>
+
+    </div>
+
+</div>
+<div class="trainers">
+        <h2>Our Trainers</h2>
+        <p>Meet our team of certified fitness professionals.</p>
+    <div class="coach-container">
+            <div class="coach-card">
+                <img src="https://easy-peasy.ai/cdn-cgi/image/quality%3D80%2Cformat%3Dauto%2Cwidth%3D700/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/105ca0a7-c480-4631-b4b0-cfb7e8396d4d.png?utm_source=chatgpt.com" alt="Arjun" style="width:100%">
+                <h3>Arjun</h3>
+                <p>Strength Coach </p>         
+            </div>
+            <div class="coach-card">
+                <img src="https://easy-peasy.ai/cdn-cgi/image/quality%3D80%2Cformat%3Dauto%2Cwidth%3D700/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/105ca0a7-c480-4631-b4b0-cfb7e8396d4d.png?utm_source=chatgpt.com" alt="Ravi" style="width:100%">
+                <h3>Ravi</h3>
+                <p>Cardio Specialist</p>
+            </div>
+            <div class="coach-card">
+                <img src="https://easy-peasy.ai/cdn-cgi/image/quality%3D80%2Cformat%3Dauto%2Cwidth%3D700/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/105ca0a7-c480-4631-b4b0-cfb7e8396d4d.png?utm_source=chatgpt.com" alt="Sneha" style="width:100%">
+                <h3>Rahul</h3>
+                <p>Yoga Instructor</p>
+            </div>
+    </div>
+</div>
+<aside>
+    <div class="fitness-tips">
+        <h3>Fitness Tips of the Day</h3>
+        <p>Follow these simple tips to stay fit and healthy:</p>
+            <ul>
+                <li>Stay hydrated throughout the day.</li>
+                <li>Eat a balanced diet rich in fruits and vegetables.</li>
+                <li>Get adequate sleep each night.</li>
+                <li>Get 7-9 hours of sleep every night.</li>
+                <li>Exercise regularly and stay consistent.</li>
+                <p>Remember:<br> small changes can lead to big results over time</p>
+            </ul>
+    </div>
+</aside>
+<footer>
+    <p>Fit Zone Gym<br>
+        123 Fitness Street, Wellness City<br>
+    </p>
+</footer>
+
+    </body>
+</html>

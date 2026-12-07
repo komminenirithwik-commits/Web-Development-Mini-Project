@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef7ee;
+    text-align: center;
+}
+
+header {
+    background: #2e7d32;
+    color: white;
+    padding: 25px;
+}
+
+.tree {
+    margin: 30px auto;
+}
+
+.generation {
+    background: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #aaa;
+}
+
+.generation span {
+    color: #388e3c;
+    font-weight: bold;
+}
+
+.line {
+    height: 35px;
+    width: 3px;
+    background: #388e3c;
+    margin: auto;
+}
+
+.generation h2 {
+    margin-bottom: 0;
+}

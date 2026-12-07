@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voter Registration Form</title>
+    <style>
+    body{
+            font-family:Arial,sans-serif;
+            background-color:white;
+            margin: 0;
+            padding: 30px;
+        }
+        .form container{
+            width:400px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        h1{
+            text-align: center;
+            color: darkblue;
+        }
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input,select{
+            width:100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+            border: 1px solidgray;
+            border-radius: 5px;
+        }
+        input:focus,
+        select:focus{
+            border: 2px solidblue;
+            outline: none;
+        }
+        .gender{
+            margin-bottom: 15px;
+        }
+        .gender label{
+            display: inline;
+            font-weight: normal;
+        }
+        .gender input{
+            width:auto;
+            margin-right: 5px;
+        }
+        .gender-option{
+           
+            flex-direction:column;
+            gap:6px;
+
+        }
+        .buttons{
+            text-align: center;
+        }
+        input[type="submit"],
+        input[type="reset"]{
+            width: auto;
+            padding:10px 20px;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin: 5px;
+        }
+        input[type="submit"]{
+            background-color: green;
+        }
+        input[type="reset"]{
+            background-color: gray;
+        }
+        input[type="submit"]:hover{
+             background-color: darkgreen;
+        }
+        input[type="reset"]:hover{
+            background-color: gray;
+        }
+        .Declaration{
+            background-color: beige;
+           border-left-color: blue;
+            border-left-width: 5px;
+            border-left-style: solid;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Voter Registration Form</h1>
+    <div class="form container">
+    <form>   
+    <fieldset>
+        <legend>Personal Information</legend>
+        <label for="text">Full Name:</label>
+        <br>
+        <input type="text" id="text" placeholder="Enter your full name" required>
+        <br><br>
+        <label for="text">Father's or Mother's Name:</label>
+        <br>
+        <input type="text" id="text" placeholder="Enter parent/guardian name" required>
+        <br><br>
+        <label for="DOB">Date of Birth:</label>
+        <br>
+        <input type="date" id="DOB" name="DOB" placeholder="Enter Your DOB" required>
+        <br><br>
+        <label >Gender:</label>
+        <div class ="gender-option">
+        <input type="radio" name="gender" value="Male" required>
+        <label>Male</label>
+        </div>
+        <div class ="gender-option">
+        <input type="radio" name="gender" value="Female" required>
+        <label>Female</label>
+        </div>
+        <div class ="gender-option">
+        <input type="radio" name="gender" value="others" required>
+        <label>Others</label>
+        </div>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Contact Information</legend>
+        <label type="tel">Mobile Number:</label>
+        <br>
+        <input for="number"id="tel" pattern="[0-9]{10}" placeholder="Enter 10-digit mobile number" required>
+        <br><br>
+        <label for="email">Email Address:</label>
+        <br>
+        <input type="email" id="email" placeholder="example@gmail.com" required>
+    </fieldset>
+    <fieldset>
+        <legend>Address Details</legend>
+        <label>Residential Address:</label>
+        <br>
+        <input type="address" id="address" placeholder="Enter your complete residential address" required>
+        <br><br>
+        <label for="state">State:</label>
+        <select id="state" name="state">
+        <option value="">--Select State--</option>
+        <option value="delhi">Delhi</option>
+        <option value="mumbai">Mumbai</option>
+        <option value="andhrapradesh">A.P</option>
+        <option value="telangana">Telangana</option>
+        </select>
+        <label for="district">District:</label>
+        <br>
+        <input type="district" id="distict" placeholder="Enter district">
+        <label for="pinc">PIN Code:</label>
+        <br>
+        <input type="text" pattern="[0-9]{6}" id="pinc" name="pinc" placeholder="Enter 6-digit PIN code">
+    </fieldset>
+    <fieldset>
+        <legend>Identification Details</legend>
+        <label for="document">Identity Document:</label>
+        <br>
+        <input type="document" id="document" name="document" placeholder="~Select Document~ required">
+        <br>
+        <label for="ID number">Identification Number:</label>
+        <br>
+        <input type="text" pattern="[0-11]{12}" id="ID number" name="ID number" placeholder="Enter Identification number" required>
+        <br>
+        <label for="file">Upload Supporting Document:</label>
+        <input type="file" id="file" name="file" >
+    </fieldset>
+    <fieldset>
+        <legend>Declaration</legend>
+        <div class="Declaration">
+         <input type="checkbox"  >
+        <p>I declare that the information provided by me is correct to the best of my knowladge</p>
+        </div>
+    </fieldset>
+    <div class="buttons">
+        <input type="submit" name="submit" value="Register">
+        <input type="reset" name="reset" value="clear">
+    </div>
+    </form>
+    </div>
+</body>
+</html>

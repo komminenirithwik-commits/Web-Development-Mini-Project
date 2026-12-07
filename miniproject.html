@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Portal</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f6fb;
+    color: #333;
+}
+header {
+    background-color: #252451;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+nav a:hover {
+    color: #a9a3ff;
+}
+.hero {
+    min-height: 350px;
+    background: linear-gradient(120deg, #252451, #6558d3);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+.hero-content h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+.btn {
+    background-color: white;
+    color: #5145b8;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.btn:hover {
+    background-color: #dedaff;
+}
+.dashboard,
+.section {
+    padding: 45px 7%;
+}
+h2 {
+    text-align: center;
+    color: #252451;
+    margin-bottom: 30px;
+    font-size: 27px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.card,
+.resource {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+.card:hover,
+.resource:hover {
+    transform: translateY(-5px);
+}
+.card h3 {
+    font-size: 30px;
+    color: #6558d3;
+    margin-bottom: 10px;
+}
+.card p {
+    color: #666;
+}
+.profile-box {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+.profile-image {
+    min-width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #6558d3;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+.profile-details p {
+    margin: 12px 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+th,
+td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #e5e5ef;
+}
+th {
+    background-color: #252451;
+    color: white;
+}
+tr:nth-child(even) {
+    background-color: #f0efff;
+}
+tr:hover {
+    background-color: #e4e1ff;
+}
+.announcement {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 850px;
+    border-left: 5px solid #6558d3;
+    border-radius: 7px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+.announcement h3 {
+    color: #5145b8;
+    margin-bottom: 10px;
+}
+.announcement p {
+    color: #666;
+    line-height: 1.5;
+}
+.resource h3 {
+    color: #5145b8;
+    margin-bottom: 12px;
+}
+.resource p {
+    color: #666;
+}
+.contact {
+    background: #252451;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #191833;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+    nav {
+        text-align: center;
+    }
+}
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }           
+    .hero-content h1 {
+        font-size: 27px;
+    }
+    .profile-box {
+        flex-direction: column;
+        text-align: center;
+    }
+    .section,
+    .dashboard {
+        padding: 30px 5%;
+    }
+    table {
+        font-size: 11px;
+    }
+    th,
+    td {
+        padding: 9px 5px;
+    }
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+}
+    </style>
+</head>
+<body> 
+    <header>
+        <div class="logo">CampusConnect</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#profile">Profile</a>
+            <a href="#academics">Academics</a>
+            <a href="#timetable">Timetable</a>
+            <a href="#announcements">Announcements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Student Information Portal</h1>
+            <p>Your one-stop destination for academic information,
+               attendance, timetable and college updates.</p>
+            <a href="#profile" class="btn">Explore Portal</a>
+        </div>
+    </section>
+    <section class="dashboard">
+        <h2>Student Dashboard</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>86%</h3>
+                <p>Attendance</p>
+            </div>
+            <div class="card">
+                <h3>8.7</h3>
+                <p>Current CGPA</p>
+            </div>
+            <div class="card">
+                <h3>6</h3>
+                <p>Total Subjects</p>
+            </div>
+            <div class="card">
+                <h3>4</h3>
+                <p>Assignments Pending</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="profile" class="section">
+        <h2>Student Profile</h2>
+        <div class="profile-box">
+            <div class="profile-image">KR</div>
+            <div class="profile-details">
+                <p><strong>Name:</strong> K.Rithwik</p>
+                <p><strong>Roll Number:</strong> 26000930</p>
+                <p><strong>Department:</strong> CSE</p>
+                <p><strong>Year:</strong> First Year</p>
+                <p><strong>Section:</strong> CSM2</p>
+                <p><strong>Email:</strong> komminenirithwik@gmail.com</p>
+            </div>
+        </div>
+    </section>
+    <section id="academics" class="section">
+        <h2>Academic Information</h2>
+        <table>
+            <tr>
+                <th>Subject</th>
+                <th>Subject Code</th>
+                <th>Attendance</th>
+                <th>Grade</th>
+            </tr>
+            <tr>
+                <td>Web Development</td>
+                <td>IT301</td>
+                <td>92%</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Database Systems</td>
+                <td>IT302</td>
+                <td>88%</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Developer Tools</td>
+                <td>IT303</td>
+                <td>81%</td>
+                <td>B+</td>
+            </tr>
+            <tr>
+                <td>Professional Skills</td>
+                <td>HS304</td>
+                <td>85%</td>
+                <td>A</td>
+            </tr>
+        </table>
+    </section>
+    <section id="timetable" class="section">
+        <h2>Class Timetable</h2>
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>9:00 - 10:00</th>
+                <th>10:00 - 11:00</th>
+                <th>11:00 - 12:00</th>
+                <th>1:00 - 2:00</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>Web Development</td>
+                <td>Developer Tools</td>
+                <td>Python</td>
+                <td>Mathematics</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Python</td>
+                <td>Computational Mathematics</td>
+                <td>Developer Tools</td>
+                <td>English</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Mathematics</td>
+                <td>Web Development</td>
+                <td>Python</td>
+                <td>Developer Tools Lab</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>CTLR</td>
+                <td>Python</td>
+                <td>English</td>
+                <td>Web Development</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>Web Development</td>
+                <td>Mathematics</td>
+                <td>CTLR</td>
+                <td>Python Lab</td>
+            </tr>
+        </table>
+    </section>
+    <section id="announcements" class="section">
+        <h2>Latest Announcements</h2>
+        <div class="announcement">
+            <h3>📢 Examination Notification</h3>
+            <p>Mid-semester examination schedule will be announced soon.</p>
+        </div>
+        <div class="announcement">
+            <h3>🎓 Technology Fest</h3>
+            <p>Students can register for the upcoming college technology fest.</p>
+        </div>
+        <div class="announcement">
+            <h3>📚 Library Reminder</h3>
+            <p>Return borrowed library books before the semester break.</p>
+        </div>
+    </section>
+    <section class="section">
+        <h2>Study Resources</h2>
+        <div class="cards">
+            <div class="resource">
+                <h3>📘 Lecture Notes</h3>
+                <p>Access subject-wise notes.</p>
+            </div>
+            <div class="resource">
+                <h3>📝 Assignments</h3>
+                <p>View assignment information.</p>
+            </div>
+            <div class="resource">
+                <h3>📄 Previous Papers</h3>
+                <p>Prepare using previous question papers.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Email: support@example.edu</p>
+        <p>Phone: +91 9876543210</p>
+        <p>College Student Support Department</p>
+    </section>
+    <footer>
+        <p>© 2026 CampusConnect | Student Information Portal</p>
+        <p>Designed using HTML and CSS</p>
+    </footer>
+</body>
+</html>

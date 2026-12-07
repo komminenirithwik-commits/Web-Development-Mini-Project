@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote Registration Form</title>
+    <style>
+    .form-container{background-color: rgb(202, 251, 198);
+     width: 50%;
+     margin: auto;
+     padding:25px;
+     border-radius: 10px;    
+     box-shadow: 0 0 10px gray;
+    }
+    label{
+          display: block;
+         margin-bottom: 5px;
+         font-weight: bold;
+        }
+    
+    h2{
+        font-family:consolas;
+        color: rgb(79, 156, 211);
+        text-align: center;
+        text-decoration-line:underline;
+        text-decoration-color: rgb(39, 180, 236);
+        text-decoration-thickness: 2px;
+    }
+    p{
+    text-align:center;
+    font-family:consolas;
+    font-size:15px;
+    }
+input, textarea{
+        width: 100%;  
+        padding: 10px 12px;
+        font-size: 16px;
+        border: 1px solid #aaa;
+        border-radius: 6px;
+        box-sizing: border-box;
+    }
+    input[type="radio"]{
+        width:auto; 
+        padding: 0px 0px; 
+        margin: 0; 
+    }
+    input[type="checkbox"]{
+        width:auto;
+        padding: 0;
+        margin: 0;
+    }
+    input[type="submit"], input[type="reset"] {
+        width: auto;
+        padding: 8px 16px;
+        font-size: 14px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .gender-options {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    .gender-option {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: normal;
+    }
+    .declaration-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    .declaration-row label {
+        margin: 0;
+        font-weight: normal;
+        display: inline;
+    }
+    .button-row {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 15px;
+    }
+    
+    input[type="submit"] {
+    background-color: rgb(79, 156, 211);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+    input[type="reset"] {
+    background-color: rgb(83, 81, 81);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.declaration-row{
+    padding: 20px;
+            background-color: rgb(226, 251, 198);
+            border-left-color: rgb(211, 158, 79) ;
+            border-left-width: 5px;
+            border-left-style: solid;
+            margin: 20px;
+          
+}
+legend{
+     
+    font-weight: bold;
+        font-size: 18px;
+        color: rgb(211, 79, 169) ;
+        padding: 5px 10px;
+        border-radius: 5px;
+        margin-bottom: 10px;} 
+
+
+    </style>
+</head>
+<body>
+    <div class="form-container">
+    <form>
+        <h2>Voter Registration Form</h2>
+            <p>Please Enter Your Details Carefully</p>
+        <fieldset>
+            <legend>Personal Information</legend>
+        <label for ="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="enter your full name" required><br><br>
+        <label for ="DOB">Date Of Birth:</label>
+        <input type="date" id="DOB" name="DOB" placeholder="enter your date of birth" required><br><br>
+        <label>Gender:</label>
+        <div class="gender-options">
+            <div class="gender-option">
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+            </div>
+            <div class="gender-option">
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+            </div>
+            <div class="gender-option">
+                <input type="radio" id="others" name="gender" value="Others">
+                <label for="others">Others</label>
+            </div>
+        </div><br><br>
+        </fieldset>
+         <fieldset>
+            <legend>Contact Details</legend>
+            <label for="Mbnumber">Mobile Number:</label>
+            <input type="tel" id="Mbnumber"name="phone" pattern="[0-9]{10}" placeholder="enter your 10 digit mobile number" required><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br><br>
+         </fieldset>
+         <fieldset>
+            <legend>Address Details</legend>
+            <label for="address">Residential Address:</label>
+            <textarea id="address" name="address"></textarea><br><br>
+            <label for="state">State:</label>
+            <select id="state" name="state">
+            <option value="#">--Select State--</option>
+            <option value="AP">Andhra Pradesh</option>
+            <option value="Assam">Assam</option>
+            <option value="Telangana">Telangana</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Chennai">Chennai</option>
+            </select><br><br>
+            <label for="district">District:</label>
+            <input type="text" id="district" name="district" placeholder="Enter District" required><br><br>
+            <label for="pinc">PIN Code:</label>
+            <input type="text" pattern="[0-9]{6}" id="pinc" name="pinc" placeholder="Enter 6-digit pincode" required>
+         </fieldset>
+         <fieldset>
+            <legend>Identification Details</legend>
+            <label for="Id docs">Identification Document:</label>
+            <select id="Id docs" name="Id docs">
+            <option value="#">--Select Document--</option>
+              <option value="Aadhar">Aadhaar Card</option>
+            <option value="PAN">PAN Card</option>
+            <option value="Passport">Passport</option>
+            <option value="Driving License">Driving License</option>
+            </select><br><br>
+            <label for="Id numb">Identification Number:</label>
+            <input type="text" id="Id numb" name="Id numb" placeholder="Enter Identification number" required><br><br>
+            <label for="Id proof">Upload Supporting Document:</label> 
+            <input type="file" id="Id proof" name="Id proof" accept=".jpg, .jpeg, .png, .pdf" required><br><br>
+         </fieldset>
+            <fieldset>
+                <legend>Declaration</legend>
+                <div class="declaration-row">
+                    <input type="checkbox" id="declaration" name="declaration" required>
+                    <label for="declaration">I declare that the information provided by me is correct to the best of my knowledge</label>
+                </div>
+                <br>
+            </fieldset>
+            <div class="button-row">
+                    <input type="submit" name="register" id="register" value="Submit Registration">
+                    <input type="reset" name="clear" id="clear" value="Reset Form">
+                </div>
+         </div>
+        </form>
+    
+</body>
+</html>

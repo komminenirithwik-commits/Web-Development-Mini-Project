@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Green Leaf Cafe</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f6f5;
+            color: #535252;
+        }
+
+        
+        nav {
+            height: 55px;
+            background-color: #075c28;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 35px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav ul li a:hover {
+            color: #c9ff00;
+        }
+
+
+        .hero {
+            height: 230px;
+            background: linear-gradient(135deg, #78d000, #45c900);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 28px;
+            font-weight: 400;
+            color: #12632d;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 13px;
+            color: #5c8b45;
+        }
+
+        
+        .about {
+            padding: 55px 20px;
+            text-align: center;
+            background-color: #f7f9f9;
+        }
+
+        .section-title {
+            font-size: 19px;
+            font-weight: normal;
+            text-decoration: underline;
+            margin-bottom: 35px;
+            color: #666;
+        }
+
+        .about p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+            font-size: 13px;
+            color: #696767;
+        }
+
+        
+        .menu {
+            padding: 15px 8%;
+            text-align: center;
+            background-color:lightyellow;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .food {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .food h3 {
+            color: #555;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .food p {
+            font-size: 12px;
+            color: #919290;
+            line-height: 1.5;
+        }
+
+        .price {
+            display: block;
+            margin-top: 12px;
+            color: #45c900;
+            font-weight: bold;
+        }
+
+
+        .gallery {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .gallery-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .gallery-box {
+            width: 200px;
+            height: 130px;
+            background: #d8e8d8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #55805b;
+            border-radius: 5px;
+        }
+
+        
+        .reserve {
+            padding: 60px 20px;
+            text-align: center;
+            background: #eef5ee;
+        }
+
+        .reserve button {
+            background: #08732e;
+            color: white;
+        }
+        .or{
+            text-align:center ;
+            color:solid black;
+        }
+        .ourmenu{
+            background-color: aliceblue;
+            text-align: center;
+        }
+        </style>
+
+
+<body>
+
+
+    <nav>
+        <div class="logo">The Green Leaf Cafe</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reserve">Reserve</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <h1>The Green Leaf Cafe</h1>
+        <p>Fresh Food &nbsp; • &nbsp; Warm Ambience &nbsp; • &nbsp; Great Company</p>
+    </section>
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            The Green Leaf Cafe has been serving fresh, homely food since 2015.
+            We believe in simple ingredients, cozy seating, and a menu that feels
+            like home. Whether you are here for a quick coffee or a long evening
+            with friends, we have something for you.
+        </p>
+    </section>
+    <section class="menu"  id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-container">
+
+            <div class="food">
+                <h3>Veg Sandwich</h3>
+                <p>Grilled with fresh vegetables.</p>
+                <b>₹120</b>
+            </div>
+
+            <div class="food">
+                <h3>Cold Coffee</h3>
+                <p>Rich and creamy.</p>
+                <b>₹100</b>
+            </div>
+
+            <div class="food">
+                <h3>Pasta Bowl</h3>
+                <p>Classic pasta with sauce.</p>
+                <b>₹160</b>
+            </div>
+
+            <div class="food">
+                <h3>Choco Brownie</h3>
+                <p>Warm brownie topped with chocolate.</p>
+                <b>₹130</b>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section class="gallery" id="gallery">
+
+        <h2>Gallery</h2>
+
+        <div class="gallery-container">
+            <div class="gallery-box">Cafe Interior</div>
+            <div class="gallery-box">Fresh Food</div>
+            <div class="gallery-box">Coffee</div>
+        </div>
+
+    </section>
+
+
+    <section class="reserve" id="reserve">
+
+        <h2>Reserve a Table</h2>
+
+        <p>Enjoy a relaxing meal with your friends and family.</p>
+        <form>
+            <label for="name">Full Name: </label>
+            <input type="text" id="name" placeholder="Enter your name">
+            <br>
+            <label for="email">Email: </label>
+            <input type="email" id="email" placeholder="Enter your email">
+            <br>
+            <label for="number">Phone Number: </label>
+            <input type="tel" pattern="[0-9]{10}" id="number" placeholder="Enter your phone number">
+            <br>
+            <label for="number">Number of Guests: </label>
+           
+            <select name="guests">
+                <option>1</option>
+                <option>2</option> 
+                <option>3</option>
+                <option>4</option>              
+            </select>
+            <br>
+            <label for="datetime-local">Reservation Date:</label>
+            <input type="date" id="datetime-local" value="dd-mm-yyyy">
+            <label>Seating Preference:</label>
+           
+            <br><br>
+            <label for="Preference">Indoor</label>
+            <input type="radio" id="Preference" required>
+            <br>
+            <label for="Preference">Outdoor</label>
+            <input type="radio" id="Preference" required>
+            <br>
+            
+        </form>
+
+        <button>Reserve Now</button>
+
+    </section>
+
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>📍 Green Leaf Street, Vijayawada</p>
+        <p>📞 +91 98765 43210</p>
+        <p href="greenleafcafe@gmail.com">greenleafcafe@gmail.com</p>
+
+    </section>
+    <div class="ourmenu">
+     <h2 class="or">Our Menu</h2>
+
+
+
+
+    </div>
+    <footer>
+        © 2026 The Green Leaf Cafe | All Rights Reserved
+    </footer>
+
+</body>
+</html>

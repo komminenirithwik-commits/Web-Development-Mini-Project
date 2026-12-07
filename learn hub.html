@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Hub</title>
+    <style>
+        nav{
+            display: flex;
+            justify-content: space-between;
+            background-color: blue; 
+        }
+        nav ul{
+            display: flex;
+            list-style:none;
+        }
+        nav a{
+            text-decoration: none;
+            color:beige;    
+        }
+        nav ul li{
+            margin-left:30px;
+            margin-right:20px;
+            font-size: 20px;
+        }
+        nav h2{
+            color:white;
+            margin-left: 10px;
+           
+        }
+        nav li a:hover{
+                background-color: yellow;
+                border-radius: 30px;
+                border:2px solid yellow;
+                color: black;
+        }
+        .navbar{
+            border-bottom:6px solid burlywood;
+        }
+        header{
+            background-color: blue;
+            text-align: center;
+            padding: 30px;
+        }
+        header h1,p{
+            color:white;
+        }
+        header p{
+            font-size: 18px;
+        }
+        header h3{
+            color: yellow;
+            font-size: 20px;
+            border-radius: 30px;
+            border:2px solid yellow;
+            margin-left: 550px;
+            margin-right: 550px;
+        }
+        header h3:hover{
+            background-color: yellow;
+            color: black;
+        }
+        .about{
+            text-align: center;
+            padding: 30px;
+            border: 5px solid blue;
+           padding: 20px;
+            margin: 50px;
+            border-radius: 30px;    
+        }
+        .about h1{
+            border: 2px solid navy;
+            border-radius: 30px;
+            color: blue;
+            padding: 10px;
+            margin-left: 500px;
+            margin-right: 500px;
+        }
+        .about p{
+            font-size: 20px;
+            color: black;
+            padding: 20px;
+        }
+        .courses {
+            text-align: center;
+            padding: 40px;
+            margin: 50px;
+        }
+        .courses h1 {
+            color: darkblue;
+            border: 4px solid darkblue;
+            display: inline-block;
+            padding: 10px 30px;
+            margin-bottom: 40px;
+        }
+        .course-container {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            flex-wrap: wrap;
+        }
+        .course-card {
+            width: 260px;
+            padding: 20px;
+            text-align: left;
+            background-color: white;
+            border: 4px solid darkblue;
+            border-radius: 15px;
+            box-shadow: 6px 7px 0px gold;
+            transition: 0.3s;
+        }
+        .course-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 10px 12px 0px blue;
+        }
+        .html {
+            border-top: 12px solid green;
+        }
+        .javascript {
+            border-top: 12px solid chocolate;
+        }
+        .fullstack {
+            border-top: 12px solid red;
+        }
+        .course-card h2 {
+            color: darkblue;
+            font-size: 21px;
+        }
+        .course-card p {
+            color: gray;
+            font-size: 16px;
+        }
+        .course-card ul {
+            padding-left: 20px;
+            line-height: 1.8;
+        }
+        .course-card li {
+            color: #444;
+        }
+        .course-card h3 {
+            color: brown;
+            font-size: 23px;
+        }
+        .free {
+            background-color: green;
+            color: white;
+            font-size: 13px;
+            padding: 4px;
+        }
+        .paid {
+            background-color: orange;
+            color: white;
+            font-size: 13px;
+            padding: 4px;
+        }
+        .course-card button {
+            background-color: #e6ad00;
+            color: darkblue;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 35px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+        .course-card button:hover {
+            background-color: blue;
+            color: white;
+        }
+        .coursesyllabus {
+            text-align: center;
+            padding: 10px;
+            margin: 20px;
+        }
+        .coursesyllabus h1 {
+            color: darkblue;
+            border: 4px solid darkblue;
+            display: inline-block;
+            padding: 10px 30px;
+            margin-bottom: 15px;
+        }
+        .syllabus-box {
+            height: 200px;
+            overflow-y: auto;
+            border: 5px solid darkblue;
+            padding: 15px;
+            width: 80%;
+            margin: 10px auto;
+            text-align: left;
+            font-size: 18px;
+            border-radius: 25px;
+            line-height: 2.5;
+        }
+        .offers {
+            text-align: center;
+            padding: 10px;
+            margin: 20px;
+        }
+        .offers h1 {
+            color: darkblue;
+            border: 4px solid darkblue;
+            display: inline-block;
+            padding: 10px 30px;
+            margin-bottom: 15px;
+        }
+        .offers-list {
+        max-width: 800px;
+        margin: 10px auto;
+        padding: 0;
+        list-style: none;
+        }
+        .offers-list li {
+            border-left: 5px solid darkblue;
+            padding: 12px;
+            margin: 30px 0;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            font-size: 18px;
+            line-height: 2.5;
+        }
+        .coursefees-section {
+            text-align: center;
+            margin: 20px 50px;
+        }
+        .coursefees-section h1 {
+            color: darkblue;
+            border: 4px solid darkblue;
+            display: inline-block;
+            padding: 10px 30px;
+        }
+        .coursefees {
+            width: 90%;
+            margin: 20px auto;
+        }
+        .coursefees table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .coursefees th,.coursefees td {
+            border: 1px solid #8aa4c8;
+            padding: 15px;
+            text-align: center;
+            border: 2px solid blue;
+        }
+        .coursefees th {
+            background-color: #1764bd;
+            color: white;
+            font-size: 22px;
+        }
+        .coursefees td {
+            font-size: 20px;
+        }
+        .enroll-section {
+            text-align: center;
+            margin: 20px;
+        }
+
+        .enroll-section h1 {
+            display: inline-block;
+            color: darkblue;
+            border: 3px solid darkblue;
+            padding: 10px 25px;
+        }
+
+        .enroll-form {
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 25px;
+            text-align: left;
+            border: 4px solid darkblue;
+            border-radius: 15px;
+            box-shadow: 8px 8px 0 gold;
+        }
+
+        .enroll-form > label {
+            display: block;
+            margin-top: 15px;
+        }
+
+        .enroll-form > input {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border: 1px solid #aaa;
+            border-radius: 6px;
+        }
+
+        .course-options {
+            margin: 18px 0;
+        }
+
+        .course-options label {
+            margin-right: 15px;
+        }
+
+        .enroll-form button {
+            padding: 10px 22px;
+            color: white;
+            background-color:darkblue ;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }   
+        .enroll-form input:focus {
+            outline: none;
+            border: 2px solid blue;
+            box-shadow: 0 0 6px lightblue;
+        }
+        .enroll-form button:hover {
+        background-color: gold;
+        color: black;
+        }   
+        #name {
+        border-left: 4px solid red;
+        }
+        #email {
+            border-left: 4px solid darkblue;
+        }
+        #student-id {
+            border-left: 4px solid gray;
+        }  
+        #name:focus {
+            border-color: red;
+        }
+        #email:focus {
+            border-color: darkblue;
+        }
+        #student-id:focus {
+            border-color: gray;
+        }        
+        footer{padding:25px 20px;background-color:#1a237e;color:white;text-align:center;border-top:6px solid #ffb300;}
+footer p{margin:6px 0;}
+footer a{color:inherit;text-decoration:underline;}                        /* inherit keyword: take the parent's colour */
+
+    </style>
+</head>
+<body>
+    <nav class="navbar" >
+        <h2>LearnHub</h2>
+        <ul>
+           <li><a href="#about">About</a></li>
+           <li><a href="#courses">Courses</a></li>
+           <li><a href="#syllabus">Syllabus</a></li>
+           <li><a href="#offers">Offers</a></li>
+           <li><a href="#enroll">Enroll</a></li>
+        </ul>
+    </nav>
+    <header class="head">
+        <h1>Learn New Skills Online</h1>
+        <p>Short,practical courses for beginners.</p>
+        <h3>Enroll now</h3>
+    </header>
+    <div class="about" id="about">
+        <h1>About LearnHub</h1>
+        <p>LearnHub is an online learning platform that offers a wide range of courses for beginners. Our mission is to provide accessible and practical education to help individuals acquire new skills and advance their careers.</p>
+    </div>
+<section class="courses" id="courses">
+    <h1>Popular Courses</h1>
+    <div class="course-container">
+        <div class="course-card html">
+            <h2>HTML and CSS <span class="free">FREE</span></h2>
+            <p>Build your first website from scratch.</p>
+            <ul>
+                <li>HTML tags</li>
+                <li>CSS styling</li>
+                <li>Layouts</li>
+            </ul>
+            <h3>Free</h3>
+            <button>Enroll</button>
+        </div>
+        <div class="course-card javascript">
+            <h2>JavaScript <span class="paid">PAID</span></h2>
+
+            <p>Add behaviour to your website.</p>
+
+            <ul>
+                <li>Functions</li>
+                <li>The DOM</li>
+                <li>Events</li>
+            </ul>
+            <h3>₹1,999</h3>
+            <button>Enroll</button>
+        </div>
+        <div class="course-card fullstack">
+            <h2>Full Stack <span class="paid">PAID</span></h2>
+            <p>Build complete web applications.</p>
+            <ul>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Databases</li>
+            </ul>
+            <h3>₹5,999</h3>
+            <button>Enroll</button>
+        </div>
+    </div>
+</section>
+<section class="coursesyllabus" id="syllabus">
+    <h1>Course Syllabus</h1>
+        <div class="syllabus-box">
+            <ol>
+                <li style="background-color: lightblue; color:black;"><span>Week 1: Introduction to HTML</span></li>
+                <li>Week 2: HTML elements and links</li>
+                <li style="background-color: lightblue; color:black;"><span>Week 3: Lists, links and images</span></li>
+                <li>Week 4: Tables and forms</li>
+                <li style="background-color: lightblue; color:black;"><span>Week 5: CSS basics</span></li>
+                <li>Week 6: Selectors and specificity</li>
+                <li style="background-color: lightblue; color:black;"><span>Week 7: Layouts</span></li>
+                <li>Week 8: Responsive design</li>
+            </ol>
+        </div>
+</section>
+<section class="offers" id="offers">
+    <h1>Today's Offers</h1>
+        <ul class="offers-list">
+            <li style="background-color: lightgrey; color:red;"><span>Mega Offer: 50% off on all courses this Friday</span></li>
+            <li style="background-color: lightgrey; color:green;"><span>Student Offer: Show your college ID for 20% off</span></li>
+            <li style="background-color: lightgrey; color:purple;"><span>New Offer: Free notes with every enrolment</span></li>
+        </ul>
+</section>
+<section class="coursefees-section" id ="fees">
+    <h1>Course Fees</h1>
+    <div class="coursefees">
+        <table >
+            <thead>
+                <tr>
+                    <th>Course</th>
+                    <th>Duration</th>
+                    <th>Fee</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML and CSS</td>
+                    <td>4 weeks</td>
+                    <td>Free</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>8 weeks</td>
+                    <td>₹1,999</td>
+                </tr>
+                <tr>
+                    <td>Full Stack</td>
+                    <td>16 weeks</td>
+                    <td>₹5,999</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+<section class="enroll-section" id="enroll">
+    <h1>Enroll Now</h1>
+
+    <form class="enroll-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="student-id">Student ID</label>
+        <input type="text" id="student-id" name="student-id" placeholder="Auto-generated" readonly>
+
+        <div class="course-options">
+            <label><input type="checkbox" name="course" value="HTML"> HTML</label>
+            <label><input type="checkbox" name="course" value="CSS"> CSS</label>
+        </div>
+
+        <button type="submit">Enroll</button>
+    </form>
+</section>
+<footer>
+    <p>LearnHub Online Academy, Vijayawada</p>
+    <p><a href="mailto:help@learnhub.example">help@learnhub.example</a></p>
+    <p>&copy; 2026 LearnHub. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
